@@ -1,5 +1,5 @@
 # Consequences of Death:
-1. **Item Loss**: Upon death, players drop only their **armour** and **tools**, which can be picked up by any others. Players do not lose **arrows**, **food**, **bags**, **pouches**, or any other **resources** in their inventory.
+1. **Item Loss**: Upon death, players drop only their [armour](https://github.com/booga-booga-reborn/wiki/wiki/armour) and **tools**, which can be picked up by any others. Players do not lose **arrows**, **food**, **bags**, **pouches**, or any other **resources** in their inventory.
 2. **Respawn**: Players respawn either at their **bed** or a random spawnpoint via the **mainmenu**.
 # Mitigation:
 1. Players can craft and equip **better armour** to reduce damage taken.
